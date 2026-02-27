@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng nhập - Báo Tường An Toàn Số</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f2f2f2;
+        }
+
+        /* HEADER */
+        header{
+            background:#c62828;
+            color:white;
+            text-align:center;
+            padding:25px 0;
+            font-size:36px;
+            font-weight:bold;
+        }
+
+        /* MENU */
+        nav{
+            background:#e0e0e0;
+            text-align:center;
+            padding:12px 0;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#000;
+            margin:0 25px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#c62828;
+        }
+
+        /* LOGIN BOX */
+        .login-container{
+            width:400px;
+            margin:60px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .login-container h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#c62828;
+        }
+
+        .form-group{
+            margin-bottom:20px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:5px;
+            font-weight:bold;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            border-radius:5px;
+            border:1px solid #ccc;
+            font-size:14px;
+        }
+
+        input:focus{
+            border-color:#c62828;
+            outline:none;
+        }
+
+        .btn{
+            width:100%;
+            padding:12px;
+            background:#c62828;
+            border:none;
+            color:white;
+            font-size:16px;
+            border-radius:6px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#a91f1f;
+        }
+
+        .extra{
+            text-align:center;
+            margin-top:15px;
+        }
+
+        .extra a{
+            text-decoration:none;
+            color:#c62828;
+            font-size:14px;
+        }
+
+        footer{
+            background:#c62828;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:50px;
+        }
+
+        @media(max-width:500px){
+            .login-container{
+                width:90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        BÁO TƯỜNG AN TOÀN SỐ
+    </header>
+
+    <nav>
+    <a href="trangchu.html">Trang chủ</a>
+    <a href="dangnhap.html">Đăng nhập</a>
+    <a href="mangxahoi.html">Mạng xã hội</a>
+    <a href="baomat2lop.html">Bảo mật 2 lớp</a>
+    <a href="luatnaninhmang.html">Luật an ninh mạng</a>
+    </nav>
+
+    <div class="login-container">
+        <h2>ĐĂNG NHẬP HỆ THỐNG</h2>
+
+        <form>
+            <div class="form-group">
+                <label>Tên đăng nhập</label>
+                <input type="text" placeholder="Nhập tên đăng nhập">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" placeholder="Nhập mật khẩu">
+            </div>
+
+            <button class="btn">Đăng nhập</button>
+        </form>
+
+        <div class="extra">
+            <p><a href="#">Quên mật khẩu?</a></p>
+            <p>Chưa có tài khoản? <a href="#">Đăng ký</a></p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Dự án Báo Tường An Toàn Số
+    </footer>
+
+</body>
+</html>

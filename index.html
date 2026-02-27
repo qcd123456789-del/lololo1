@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo Tường An Toàn Số</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f2f2f2;
+        }
+
+        /* ===== HEADER ===== */
+        header{
+            background:#c62828;
+            color:white;
+            text-align:center;
+            padding:25px 0;
+            font-size:34px;
+            font-weight:bold;
+            letter-spacing:1px;
+        }
+
+        /* ===== MENU ===== */
+        nav{
+            background:#e0e0e0;
+            padding:12px 0;
+            text-align:center;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:black;
+            margin:0 20px;
+            font-weight:bold;
+            font-size:16px;
+        }
+
+        nav a:hover{
+            color:#c62828;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container{
+            width:90%;
+            margin:25px auto;
+            display:flex;
+            gap:20px;
+        }
+
+        /* ===== CONTENT LEFT ===== */
+        .content{
+            flex:3;
+            background:white;
+            padding:25px;
+            border-radius:8px;
+        }
+
+        .content h1{
+            margin-bottom:15px;
+        }
+
+        .content h2{
+            margin-top:25px;
+            font-size:26px;
+        }
+
+        .content p{
+            line-height:1.6;
+            margin-bottom:15px;
+        }
+
+        .content ul{
+            margin-left:20px;
+            margin-top:10px;
+        }
+
+        .content li{
+            margin-bottom:8px;
+        }
+
+        .content img{
+            width:100%;
+            margin-top:15px;
+            border-radius:6px;
+        }
+
+        /* ===== SIDEBAR RIGHT ===== */
+        .sidebar{
+            flex:1;
+            background:white;
+            padding:20px;
+            border-radius:8px;
+        }
+
+        .sidebar h3{
+            margin-bottom:15px;
+        }
+
+        .sidebar img{
+            width:100%;
+            border-radius:6px;
+            margin-bottom:10px;
+        }
+
+        .info-box{
+            background:#c62828;
+            color:white;
+            padding:18px;
+            border-radius:8px;
+            margin-top:15px;
+            text-align:center;
+            font-weight:bold;
+        }
+
+        /* ===== BUTTON ===== */
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:12px 25px;
+            background:#c62828;
+            color:white;
+            text-decoration:none;
+            border-radius:6px;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#a91f1f;
+        }
+
+        /* ===== FOOTER ===== */
+        footer{
+            background:#c62828;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media(max-width:768px){
+            .container{
+                flex-direction:column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        BÁO TƯỜNG AN TOÀN SỐ
+    </header>
+
+    <nav>
+    <a href="trangchu.html">Trang chủ</a>
+    <a href="dangnhap.html">Đăng nhập</a>
+    <a href="mangxahoi.html">Mạng xã hội</a>
+    <a href="baomat2lop.html">Bảo mật 2 lớp</a>
+    <a href="luatnaninhmang.html">Luật an ninh mạng</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Nội dung chính -->
+        <div class="content">
+            <h1>Chào mừng đến với dự án An Toàn Số</h1>
+
+            <p>
+                Chúng ta đang sống trong thời đại mà <b>dữ liệu là tài sản</b>.
+                Việc mất tài khoản Facebook hay lộ tin nhắn riêng tư không chỉ phiền toái
+                mà còn tiềm ẩn nhiều rủi ro nghiêm trọng.
+            </p>
+
+            <h2>1. PHÒNG TRANH VÀ GIỮ AN TOÀN TRÊN KHÔNG GIAN MẠNG</h2>
+
+            <ul>
+                <li><b>Sử dụng mật khẩu mạnh:</b> Ít nhất 8 ký tự, có chữ hoa, chữ thường, số và ký tự đặc biệt.</li>
+                <li><b>Bật xác thực 2 lớp:</b> Giúp tài khoản an toàn hơn ngay cả khi lộ mật khẩu.</li>
+                <li><b>Cẩn thận với link lạ:</b> Không nhấp vào đường link không rõ nguồn gốc.</li>
+                <li><b>Bảo vệ thông tin cá nhân:</b> Hạn chế công khai số điện thoại, địa chỉ.</li>
+            </ul>
+
+            <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7" alt="An toàn mật khẩu">
+
+            <a href="dangnhap.html" class="btn">ĐĂNG NHẬP HỆ THỐNG</a>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Thông tin</h3>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Logo_of_the_Ministry_of_Public_Security_%28Vietnam%29.svg" alt="Bộ Công An">
+
+            <p><b>Cổng thông tin điện tử Bộ Công An</b></p>
+            <p>Kênh chính thống về an ninh mạng</p>
+
+            <div class="info-box">
+                Học tập theo gương Bác Hồ vĩ đại<br>
+                Dùng mạng văn minh là yêu nước
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Dự án Báo Tường An Toàn Số
+    </footer>
+
+</body>
+</html>
